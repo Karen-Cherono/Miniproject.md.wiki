@@ -1,13 +1,14 @@
 # *Documentation of the commands used for the bioinformatics mini-project*
 
->> For the paper I worked on, sequencing was performed on an illumina platform and most of the tools I used are tailored to illumina or short read 
-   sequences.
+>> For the paper I worked on, sequencing was performed on an illumina platform. Illumina gets sequence data from both strands of input sequence which means it outputs data from both ends of the input and is normally reported two files R1 and R2. Most of the tools I used are tailored to illumina or short read sequences.
+
 ## *Downloading the sequences and splitting the forward and reverse strands*
 
 >> I used sra-tookit to download the sequences from NCBI site. So I first installed the package i.e `conda create -n SRA-tookit` `conda install -c bioconda sra-tools`.  
    I used a script with the following commands `prefetch` and `fasterq-dump`.
    First navigate to the sra-toolkit environment where the sra-tools package is installed then;
->> #!/bin/bash (shebang)
+
+>>` #!/bin/bash` (shebang)
 >> ` cd./` (the current directory)
 >> ` prefetch ERR775977` (download the sequences under the accession number)
 >> ` cd ERR775977` (enter the directory created after download)
