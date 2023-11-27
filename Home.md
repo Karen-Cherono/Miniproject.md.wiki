@@ -1,5 +1,5 @@
-# *Documentation of the commands used for the bioinformatics mini-project 
-on Longitudinal genomic surveillance of multidrug-resistant Escherichia coli carriage in a long-term care facility in the United Kingdom*
+# *Documentation of the commands used for the bioinformatics mini-project *
+# on *Longitudinal genomic surveillance of multidrug-resistant Escherichia coli carriage in a long-term care facility in the United Kingdom*
 
 >> For the paper we worked on, sequencing was performed on an Illumina platform. Illumina gets sequence data from both strands of the input sequence which means it outputs data from both ends of the input and is normally reported in two files R1 and R2. Most of the tools we use are tailored to Illumina or short-read sequences.
 
