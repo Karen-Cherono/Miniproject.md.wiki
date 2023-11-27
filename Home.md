@@ -33,7 +33,7 @@
 
    `do`
 
-  ` mlst $ i -q |f1,2,3 >> E.coli_sequence_Types.tsv`
+  ` mlst $ s -q |f1,2,3 >> E.coli_sequence_Types.tsv`
 
    `done`
 
